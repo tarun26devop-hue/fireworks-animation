@@ -17,4 +17,4 @@ Click anywhere to launch fireworks! They explode with realistic trails and gravi
 ## 💡 How to Run
 1. Clone this repo  
    ```bash
-   git clone https://github.com/your-username/fireworks-animation.git
+   git clone https://github.com/tarun26devop-hue/fireworks-animation.git
